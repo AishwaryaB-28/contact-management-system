@@ -1,4 +1,4 @@
-# Contact Management System (Python CLI)
+# Contact Management System
 
 A lightweight command-line contact manager built with Python that stores contact records persistently in a local JSON file.
 
